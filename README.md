@@ -46,7 +46,5 @@ The script checks keys and split coverage and writes means, sample standard devi
 | iterations.csv | Objective and scores at selected iterations |
 | scale.csv | MNIST and PIE subsets, runtime and peak memory in MiB |
 | ablation.csv | Component and parameter controls. BEC denotes the full method |
-| candidates.csv, weights.csv | Candidate margins, weights and split diagnostics. Blank correlations are undefined |
-| factor.csv, mechanism.csv | Paired factorization and decision diagnostics |
 
 ACC and NMI in the main, ratio and noise tables are fractions. As a cross-check, the BEC-NMF mean ACC over the 300 runs per corruption is 93.37% for salt-and-pepper noise and 96.82% for block occlusion.
